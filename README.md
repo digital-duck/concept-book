@@ -32,6 +32,26 @@ Pick a domain, click any concept node, see the exact learning path, and generate
 | Structured Prompt Language (SPL) | CS | Research | [digital-duck/SPL.py](https://github.com/digital-duck/SPL.py) |  https://arxiv.org/abs/2607.07727 | [🚦](https://github.com/digital-duck/SPL.py/graphs/traffic) |
 
 
+---
+
+## Mobile Reader
+
+| Book Title | github.io URL |
+|---|---|
+| Data Science 数据| https://digital-duck.github.io/cb-data-science/ | 
+| Algorithms 算法 | https://digital-duck.github.io/cb-algorithms/ | 
+| Data Structures 数据结构 | https://digital-duck.github.io/cb-data-structure/ | 
+| Graph Theory 图论| https://digital-duck.github.io/cb-graph-network/ | 
+| Calculus 微积分 | https://digital-duck.github.io/cb-calculus/ | 
+| Linear Algebra 线性代数 | https://digital-duck.github.io/cb-linalg/ | 
+| Statistics 统计 | https://digital-duck.github.io/cb-statistics/ | 
+| Physics 物理 | https://digital-duck.github.io/cb-college-physics/ | 
+| Chemistry 化学| https://digital-duck.github.io/cb-chemistry/ | 
+| Biology 生物 | https://digital-duck.github.io/cb_biology/ | 
+| Jing-Qi-Shen 精气神  | https://digital-duck.github.io/cb-jinqishen/ | 
+| Meta-Health 元健康 | https://digital-duck.github.io/cb-meta-health/ | 
+| Zinets 字网 | https://digital-duck.github.io/cb-zinets/ | 
+| World Powers 强国史 | https://digital-duck.github.io/cb-world-powers/ | 
 
 ---
 
